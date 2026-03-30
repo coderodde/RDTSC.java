@@ -1,0 +1,49 @@
+# =========================
+# C++ (Visual Studio)
+# =========================
+
+# Ignore all build outputs
+RDTSC.cpp/x64/Debug/
+RDTSC.cpp/x64/Release/
+
+# Ignore intermediate files
+RDTSC.cpp/**/*.obj
+RDTSC.cpp/**/*.pdb
+RDTSC.cpp/**/*.ilk
+RDTSC.cpp/**/*.tlog/
+RDTSC.cpp/**/*.lastbuildstate
+RDTSC.cpp/**/*.log
+RDTSC.cpp/**/microsoft/
+
+# Ignore nested project artifacts
+RDTSC.cpp/RDTSC.cpp/
+RDTSC.cpp/x64/
+
+# =========================
+# BUT keep the release DLL
+# =========================
+
+!RDTSC.cpp/x64/
+!RDTSC.cpp/x64/Release/
+!RDTSC.cpp/x64/Release/*.dll
+
+# =========================
+# Java / Maven
+# =========================
+
+# Build output
+RDTSC.java/target/
+
+# =========================
+# OS / IDE noise
+# =========================
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Visual Studio workspace
+RDTSC.cpp/.vs/
+
+# Logs
+*.log
